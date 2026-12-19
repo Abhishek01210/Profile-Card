@@ -1,6 +1,6 @@
 # Abhishek Singh
 
-A personal profile card for the AveFold Software Engineer practical assignment. Abhishek Singh is an AI Automation Engineer building AI agents and intelligent automation workflows. Visitors can explore seven skills, play his name on the keyboard and save a contact card.
+A personal profile card. I'm an AI Automation Engineer building AI agents and intelligent automation workflows. Visitors can explore seven skills, play my name on the keyboard and save a contact card.
 
 ## Open the page
 
