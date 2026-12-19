@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Abhishek Singh, AI Automation Engineer</title>
+  <meta name="description" content="Abhishek Singh, AI Automation Engineer working with Python, FastAPI and API integration. Download a digital contact card.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script>
+    // Set an explicit choice before first paint. With no choice, CSS follows the OS.
+    try {
+      const theme = localStorage.getItem('as-profile-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
+    // Reserve the final layout before first paint. Fail open if a script cannot load.
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: no-preference)').matches &&
+        Element.prototype.animate && !document.hidden) {
+      const html = document.documentElement;
+      html.dataset.intro = 'pending';
+      const release = () => {
+        if (html.dataset.intro === 'pending') delete html.dataset.intro;
+      };
+      document.addEventListener('DOMContentLoaded', release, {once: true});
+      setTimeout(release, 3500);
+    }
+  </script>
+  <link rel="stylesheet" href="profile.css">
+  <script defer src="assets/hairline.js"></script>
+  <script defer src="profile.js"></script>
+  <script defer src="entrance.js"></script>
+</head>
+<body>
+  <main class="profile" aria-labelledby="name">
+    <div class="intro">
+      <div class="console" aria-hidden="true">
+        <div><span>&gt; Initializing system...</span><i></i></div>
+        <div><span>&gt; Loading engineer.profile...</span><i></i></div>
+        <div><span>&gt; Generating blueprint...</span><i></i></div>
+      </div>
+      <button type="button" class="skip">Skip intro
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 10 7-10 7zM19 5v14"/></svg>
+      </button>
+    </div>
+    <div class="grid-paper" aria-hidden="true"></div>
+    <header>
+      <svg class="mark" aria-hidden="true" viewBox="0 0 66 36" fill="currentColor">
+        <path d="M0 34 20 2h10l5 32h-9l-2.8-21-7.1 12h6.2l1 9ZM61 10H46.7c-3.7 0-4 3.7-.8 4.2l7.2 1.2C65 17.5 60 34 48.4 34H37l-1.2-8h13.8c3.6 0 4-3.7.5-4.3l-7-1.2C31 18.4 35 2 47.7 2H66Z"/>
+      </svg>
+      <button class="theme" type="button" role="switch" aria-label="Dark mode" aria-checked="false" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.6 14.5A9 9 0 0 1 9.5 3.4 9 9 0 1 0 20.6 14.5Z"/></svg>
+      </button>
+    </header>
+
+    <div class="details">
+      <h1 id="name">Abhishek Singh</h1>
+      <p>AI Automation Engineer</p>
+      <p class="bio">Building AI agents and intelligent automation workflows.</p>
+      <ul class="skills" aria-label="Technical skills">
+        <li><button class="skill" data-skill="python" type="button" disabled><span class="skill-content"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M11.9 1C6.4 1 6.8 3.3 6.8 3.3v3H12V7H4.7C.6 7 1 12 1 12c0 5 3.5 4.9 3.5 4.9h2v-2.7a3.3 3.3 0 0 1 3.4-3.4h5.3s3 0 3-3V4s.4-3-6.3-3Zm-2.6 2a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM12.1 23c5.5 0 5.1-2.3 5.1-2.3v-3H12V17h7.3c4.1 0 3.7-5 3.7-5 0-5-3.5-4.9-3.5-4.9h-.4v1a3.6 3.6 0 0 1-3.7 3.6h-5.3s-2.8 0-2.8 3V20s-.7 3 4.8 3Zm2.6-2a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg><span class="skill-label">Python</span></span></button></li>
+        <li><button class="skill" data-skill="fastapi" type="button" disabled><span class="skill-content"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 1 0 0-22Zm1.8 2.6L6 13h5.4l-1.3 7.4L18 10.8h-5.4Z"/></svg><span class="skill-label">FastAPI</span></span></button></li>
+        <li><button class="skill" data-skill="api" type="button" disabled><span class="skill-content"><svg class="connection" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.08-7.08l-1.72 1.72M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.08 7.08l1.72-1.72"/></svg><span class="skill-label">API Integration</span></span></button></li>
+        <li><button class="skill" data-skill="rag" type="button" disabled><span class="skill-content"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><span class="skill-label">RAG</span></span></button></li>
+        <li><button class="skill" data-skill="prompt" type="button" disabled><span class="skill-content"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 6 6 6-6 6m9 0h7"/></svg><span class="skill-label">Prompt Engineering</span></span></button></li>
+        <li><button class="skill" data-skill="workflow" type="button" disabled><span class="skill-content"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 14h7v7h-7zM6.5 10v4.5a3 3 0 0 0 3 3H14"/></svg><span class="skill-label">Workflow Automation</span></span></button></li>
+        <li><button class="skill" data-skill="llms" type="button" disabled><span class="skill-content"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 3V6a2 2 0 0 1 2-2Zm2 5h10M7 13h6"/></svg><span class="skill-label">LLMs</span></span></button></li>
+      </ul>
+      <a class="download" href="abhishek-singh.vcf" download="Abhishek-Singh.vcf" type="text/vcard">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+        Download contact <span>.vcf</span>
+      </a>
+    </div>
+
+    <figure class="illustration" aria-label="Interactive keyboard">
+      <div class="drawing">
+        <svg class="draft" viewBox="0 0 400 320" aria-hidden="true">
+          <defs>
+            <pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+              <path d="M0 0V3"/>
+            </pattern>
+            <path id="cable" d="M182 124 223 103.5 C262 84 297 115 326 100.5 S353 56 421 54 H650"/>
+          </defs>
+          <g class="guides">
+            <path d="m12 120 320 160M65 65l326 163M17 161 211 64m-3 221 183-91"/>
+            <path class="crosses" d="M56 82h8m-4-4v8M333 150h8m-4-4v8M88 229h8m-4-4v8M344 265h8m-4-4v8"/>
+          </g>
+          <g class="construction" transform="translate(0 8)">
+            <path class="risers" d="M53 78v81M130 31v84M347 139v84M270 185v86"/>
+            <path class="dimensions" d="M40 162 252 268M45 151l-10 20m223 87-11 21M34 164l12-4m200 110 12-4M288 270l72-36m-77 26 10 20m62-56 10 20m-83 24 12 4m60-40 12 4"/>
+            <text transform="translate(146 227) rotate(26.565)">15u</text>
+            <text transform="translate(330 263) rotate(-26.565)">5u</text>
+          </g>
+          <path class="shade" fill="url(#hatch)" d="M42 151q-6 3 0 6l207 104q10 5 20 0l72-36q8-4 0-8L121 108Z"/>
+          <g class="wire">
+            <use href="#cable" class="sheath"/>
+            <use href="#cable" class="insulation"/>
+            <use href="#cable" class="glint"/>
+            <g class="pulse">
+              <use href="#cable"/>
+              <use href="#cable"/>
+            </g>
+            <path class="plug" d="M175 120l19-9 8 4v6l-19 10-8-5Z"/>
+            <path class="plug" d="m194 111 8 4-19 10-8-5Zm-3 2 8 4v5m-11-8 8 4v6"/>
+          </g>
+          <g class="traces"></g>
+        </svg>
+        <div id="board" class="diagram" aria-describedby="instructions"></div>
+        <noscript><img src="assets/keyboard.svg" alt="Isometric mechanical keyboard with orange keys"></noscript>
+      </div>
+      <figcaption hidden>
+        <span class="sr-only" id="instructions">Move over the keys or focus the keyboard and type letters or numbers. Escape releases the keys.</span>
+        <button class="play" type="button" aria-label="Play my name on the keyboard">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.7a1 1 0 0 1 1.5-.9l12 7.3a1 1 0 0 1 0 1.8l-12 7.3a1 1 0 0 1-1.5-.9Z"/></svg>
+          <span>Play my name</span>
+        </button>
+        <div class="simulation" id="simulation" role="group" aria-labelledby="demo-title" hidden>
+          <div class="demo-head">
+            <strong id="demo-title"></strong>
+            <button class="close" type="button" aria-label="Close simulation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+          </div>
+          <div class="example" role="status" aria-atomic="true">
+            <span class="request"></span>
+            <span class="response"></span>
+          </div>
+          <button class="step" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6"/></svg><span></span></button>
+        </div>
+      </figcaption>
+    </figure>
+  </main>
+</body>
+</html>

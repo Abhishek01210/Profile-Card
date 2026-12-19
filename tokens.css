@@ -1,0 +1,54 @@
+:root {
+  color-scheme: light dark;
+  --font-display: "Host Grotesk", "Segoe UI", sans-serif;
+  --font-body: var(--font-display);
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --inset: clamp(32px, 5vw, var(--space-2xl));
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-micro: 140ms;
+  --dur-short: 240ms;
+  --color-paper: light-dark(#efefec, #121416);
+  --color-paper-2: light-dark(#fdfcf9, #1e2023);
+  --color-paper-3: light-dark(#eeede9, #141619);
+  --color-ink: light-dark(#20211f, #f5f4ee);
+  --color-ink-2: light-dark(#363735, #dbdcd9);
+  --color-muted: light-dark(#5f615d, #b4b7b8);
+  --color-rule: light-dark(#d9d9d3, #393b40);
+  --color-rule-2: light-dark(#c4c5bf, #51545a);
+  --color-accent: light-dark(#fe6923, #ff803d);
+  --color-focus: light-dark(#b33f00, #ff934d);
+  --color-accent-ink: light-dark(#22201c, #261c16);
+  --color-thumb: light-dark(#fefefd, #393b40);
+  --shadow-thumb: 0 1px 4px light-dark(#22231e2e, #10111259);
+  --shadow-card: 0 20px 48px -26px light-dark(#33342b30, #0000), 0 4px 12px -6px light-dark(#38382c16,#0000);
+  --color-line: light-dark(#363631, #d9d9d2);
+  --color-guide: light-dark(#d8d8d1, #44474c);
+  --color-cross: light-dark(#999c93, #83868a);
+  --color-key: light-dark(#fffef9, #43464b);
+  --color-side: light-dark(#e9e8e2, #292b2f);
+  --color-case: light-dark(#e0dfd8, #2e3036);
+  --color-key-shadow: light-dark(#1819161a, #13151852);
+  --color-wire: light-dark(#482718, #101114);
+  --color-glint: light-dark(#ffb88b, #ffc197);
+  --color-key-mid: light-dark(#f4560e, #f4651e);
+  --clear: transparent;
+}
+:root[data-theme="light"] { color-scheme: light }
+:root[data-theme="dark"] { color-scheme: dark }
+:root {
+  --color-tint: color-mix(in srgb, var(--color-accent) 8%, var(--color-paper-2));
+  --color-keyline: color-mix(in srgb, var(--color-accent) 64%, var(--color-rule));
+}
+:root {
+  --font-terminal: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --color-draft: light-dark(#3a586e, #a6c5d8);
+  --color-grid: light-dark(#385a7518, #99c2e11b);
+  --color-pulse: light-dark(#ffebb9, #fff4da);
+  --color-wave: light-dark(#ff812f, #ff994e);
+}
